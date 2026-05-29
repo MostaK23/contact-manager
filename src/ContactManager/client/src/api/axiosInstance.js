@@ -2,7 +2,7 @@ import axios from "axios";
 import { StatusCodes } from "http-status-codes"
 
 const api = axios.create({
-  baseURL: import.meta.env.BACKEND_URL || "https://localhost:7224/api",
+  baseURL: import.meta.env.BACKEND_URL || "http://localhost:5248/api",
   timeout: 10000,
   headers: {
     "Content-Type": "application/json",
